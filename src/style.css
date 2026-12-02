@@ -1,0 +1,18 @@
+.qty-input::-webkit-outer-spin-button,
+.qty-input::-webkit-inner-spin-button {
+  margin: 0;
+  -webkit-appearance: none;
+}
+
+.qty-input {
+  -moz-appearance: textfield;
+  appearance: textfield;
+}
+
+.store-toast {
+  z-index: 1080;
+}
+
+.cart-panel {
+  width: min(24rem, 100%);
+}
